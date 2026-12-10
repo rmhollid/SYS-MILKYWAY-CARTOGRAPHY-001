@@ -1,3 +1,5 @@
+![Milky Way Cartography](.github/branding/aesthetic-banner.svg)
+
 # SYS-MILKYWAY-CARTOGRAPHY-001
 
 STSF cartographic navigation system for the Milky Way Galaxy.

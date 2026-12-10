@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title desc">
+  <title id="title">Milky Way Cartography</title>
+  <desc id="desc">SYS-MILKYWAY-CARTOGRAPHY-001. Cartographic navigation for the Milky Way.</desc>
+  <!-- GitHub identification plate adapted from Aesthetic-001 v2.0.0 visual product d88f751194f2fd57b7ff51ba49021c5616c13015d00378f92acaaf7b4ccc8e53. -->
+  <rect width="1200" height="288" fill="#111315"/>
+  <rect x="1" y="1" width="1198" height="286" fill="none" stroke="#2B3035" stroke-width="2"/>
+  <rect x="40" y="36" width="4" height="216" fill="#2B3035"/>
+  <g font-family="DejaVu Sans Mono, Consolas, monospace" fill="#D9DEE2">
+    <rect x="64" y="40" width="8" height="18" fill="#C48A32"/>
+    <text x="88" y="55" font-size="20" letter-spacing="2">SYS-MILKYWAY-CARTOGRAPHY-001</text>
+    <text x="64" y="151" font-size="75" font-weight="700" letter-spacing="-2">Milky Way Cartography</text>
+    <text x="64" y="202" font-size="27">Cartographic navigation for the Milky Way</text>
+    <path d="M64 222H1136" stroke="#2B3035" stroke-width="2"/>
+    <text x="64" y="250" font-size="17" letter-spacing="1">ANDROID PROOF OF CONCEPT</text>
+  </g>
+</svg>
