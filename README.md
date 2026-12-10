@@ -4,7 +4,7 @@
 
 STSF cartographic navigation system for the Milky Way Galaxy.
 
-Current public proof of concept: **Android POC v0.1.1**.
+Current public source baseline: **Android POC v0.1.1**. The prebuilt APK and packaged source archive are not currently downloadable from this repository.
 
 ## Mission
 
@@ -53,7 +53,7 @@ app/        Android source
 std/        system standard
 prg/        program description
 artifacts/  bound design/validation artifacts
-releases/   packaged POC artifacts and checksums
+releases/   historical POC release notes and checksums
 ```
 
 The canonical human-readable package access file is also retained as `read me.txt`.
@@ -66,7 +66,7 @@ Never commit `.keystore`, `.jks`, signing passwords, private keys, or other secr
 
 ## Integrity
 
-Release artifacts include SHA-256 sidecars. Verify the digest before installation or archival use.
+The [v0.1.1 checksums](releases/SHA256SUMS_v0.1.1.txt) record the original APK and source archive digests. Neither artifact is present in this checkout or on GitHub Releases. If you obtain an original artifact separately, verify it against the recorded digest. A GitHub-generated source ZIP is not the original packaged source archive.
 
 ## Status
 
